@@ -280,7 +280,7 @@ export default function TrainPage() {
           }}
         >
           <div className="flex items-center gap-3">
-            <Link href="/">
+            <Link href="/home">
               <svg
                 width="28"
                 height="28"
@@ -295,7 +295,7 @@ export default function TrainPage() {
               </svg>
             </Link>
             <Link
-              href="/"
+              href="/home"
               className="text-xl font-semibold text-gray-900 tracking-tight hover:opacity-70"
             >
               Design

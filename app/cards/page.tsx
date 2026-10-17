@@ -1011,7 +1011,7 @@ export default function PrinciplesPage() {
             }}
           >
             <div className="flex items-center gap-2">
-              <Link href="/" className="cursor-pointer">
+              <Link href="/home" className="cursor-pointer">
                 <svg
                   width="28"
                   height="28"

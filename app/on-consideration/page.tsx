@@ -31,7 +31,7 @@ export default function OnConsiderationPage() {
         {/* Header - max-width 1120px */}
         <div style={{ maxWidth: "1120px", margin: "0 auto" }}>
           <div className="flex items-center gap-3">
-            <Link href="/">
+            <Link href="/home">
               <svg
                 width="28"
                 height="28"
@@ -45,7 +45,7 @@ export default function OnConsiderationPage() {
                 />
               </svg>
             </Link>
-            <Link href="/" className="text-xl font-semibold text-gray-900 tracking-tight hover:opacity-70">
+            <Link href="/home" className="text-xl font-semibold text-gray-900 tracking-tight hover:opacity-70">
               Design
             </Link>
           </div>

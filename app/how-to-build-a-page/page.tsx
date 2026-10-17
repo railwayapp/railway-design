@@ -30,7 +30,7 @@ export default function HowToBuildAPage() {
         <div className="max-w-4xl mx-auto">
           {/* Header */}
           <div className="flex items-center gap-2 mb-8">
-            <Link href="/" className="cursor-pointer">
+            <Link href="/home" className="cursor-pointer">
               <svg
                 width="28"
                 height="28"
